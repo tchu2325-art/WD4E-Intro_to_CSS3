@@ -12,6 +12,8 @@ header {
 nav {
   background-color: #e8eef4;
   color: #222222;
+  display: inline-block;
+  width: 80%;
 }
 
 /* Bước 6: main - màu nền và cỡ chữ */
@@ -32,6 +34,7 @@ li {
   display: inline-block;
   width: 150px;
 }
+*/
 
 /* Bước 9: h1 - căn chỉnh, phông chữ, màu */
 h1 {
@@ -46,4 +49,25 @@ p {
 }
 footer a {
   color: #ffffff;
+}
+nav img {
+  width: 10%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: center;
+  align-items: center;
+  row-gap: 20px;
+}
+
+.grid img {
+  width: 100%;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
 }
