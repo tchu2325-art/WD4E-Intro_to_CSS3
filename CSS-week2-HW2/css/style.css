@@ -30,6 +30,7 @@ footer {
 }
 
 /* Bước 8: li - display và width */
+/*
 li {
   display: inline-block;
   width: 150px;
