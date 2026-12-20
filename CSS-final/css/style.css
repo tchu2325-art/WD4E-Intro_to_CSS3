@@ -1,49 +1,115 @@
-body{
-  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   font-size: 150%;
 }
-/* Bước 4: header - màu nền */
+
 header {
   background-color: #1b3a5c;
   color: #ffffff;
 }
 
-/* Bước 5: nav - màu nền */
 nav {
   background-color: #e8eef4;
   color: #222222;
+  display: inline-block;
+  width: 80%;
 }
 
-/* Bước 6: main - màu nền và cỡ chữ */
 main {
   background-color: #ffffff;
   color: #222222;
   font-size: 18px;
 }
 
-/* Bước 7: footer - màu nền */
 footer {
   background-color: #1b3a5c;
   color: #ffffff;
 }
 
-/* Bước 8: li - display và width */
-li {
-  display: inline-block;
-  width: 150px;
+footer a {
+  color: #ffffff;
 }
 
-/* Bước 9: h1 - căn chỉnh, phông chữ, màu */
 h1 {
   text-align: center;
   font-family: Georgia, "Times New Roman", serif;
   color: #ffffff;
 }
 
-/* Bước 10: p - chiều cao dòng */
 p {
   line-height: 1.6;
 }
-footer a {
+
+nav img {
+  width: 10%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: center;
+  align-items: center;
+  row-gap: 20px;
+}
+
+.grid img {
+  width: 100%;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+a[href="#main-content"] {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+}
+
+a[href="#main-content"]:focus {
+  left: 0;
+  background-color: #ffffff;
+  color: #1b3a5c;
+  padding: 8px 12px;
+  z-index: 10;
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  padding: 0;
+}
+
+nav a {
+  color: #1b3a5c;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+nav a: hover {
+  background-color: #1b3a5c;
   color: #ffffff;
+}
+
+img {
+  border: 3px solid #1b3a5c;
+  padding: 4px;
+  border-radius: 12px;
+}
+
+.grid img {
+  transition: transform 0.3s;
+}
+
+grid img: hover {
+  transform: scale(1.05);
+}
+
+.flex img:nth-child(even) {
+  border-radius: 50%;
 }
