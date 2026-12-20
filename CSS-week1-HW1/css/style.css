@@ -2,3 +2,44 @@ body{
   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   font-size: 150%;
 }
+/* Bước 4: header - màu nền */
+header {
+  background-color: #1b3a5c;
+  color: #ffffff;
+}
+
+/* Bước 5: nav - màu nền */
+nav {
+  background-color: #e8eef4;
+}
+
+/* Bước 6: main - màu nền và cỡ chữ */
+main {
+  background-color: #ffffff;
+  color: #222222;
+  font-size: 18px;
+}
+
+/* Bước 7: footer - màu nền */
+footer {
+  background-color: #1b3a5c;
+  color: #ffffff;
+}
+
+/* Bước 8: li - display và width */
+li {
+  display: inline-block;
+  width: 150px;
+}
+
+/* Bước 9: h1 - căn chỉnh, phông chữ, màu */
+h1 {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #ffffff;
+}
+
+/* Bước 10: p - chiều cao dòng */
+p {
+  line-height: 1.6;
+}
