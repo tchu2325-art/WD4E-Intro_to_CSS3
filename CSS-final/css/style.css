@@ -91,7 +91,7 @@ nav a {
   border-radius: 8px;
 }
 
-nav a: hover {
+nav a:hover {
   background-color: #1b3a5c;
   color: #ffffff;
 }
@@ -106,7 +106,7 @@ img {
   transition: transform 0.3s;
 }
 
-grid img: hover {
+.grid img: hover {
   transform: scale(1.05);
 }
 
